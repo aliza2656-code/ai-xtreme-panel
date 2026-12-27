@@ -1,81 +1,68 @@
-# AI Xtreme Premium IPTV Panel
+# AI Xtreme IPTV Panel 2027
 
-AI Xtreme Premium IPTV Panel - Ubuntu install, license activation via WhatsApp.
+![AI Xtreme](https://img.shields.io/badge/AI%20Xtreme-IPTV%20Panel%202027-blue)
+![Xtreme UI](https://img.shields.io/badge/Xtreme%20UI-Premium%20Theme-purple)
+![Version](https://img.shields.io/badge/version-v8.7.3-green)
+![Ubuntu](https://img.shields.io/badge/Ubuntu-One--Command%20Install-orange)
+![Performance](https://img.shields.io/badge/Performance-High-success)
+![Codecs](https://img.shields.io/badge/Codecs-All%20Supported%20Options-lightgrey)
+![Ports](https://img.shields.io/badge/ports-25500%20%7C%2025461-informational)
 
-## Download
+**AI Xtreme IPTV Panel 2027** is a professional, high-performance IPTV management panel built with the **Xtreme UI** — a fully high-graphic premium theme designed for a modern, clean, and fast admin experience on Ubuntu servers.
 
-Download the latest package from this repository:
+## One-Command Install (Ubuntu)
 
-- **AI-Xtreme-GitHub-Public-Package-v8.7.3.zip** (in this repo, or from Releases v8.7.3)
-- Repository: https://github.com/aliza2656-code/ai-xtreme-panel
-
-## Installation (Ubuntu)
-
-1. Use a fresh Ubuntu server (root / sudo access recommended).
-2. Download and extract the package:
+Copy, paste, and run this single command on a fresh Ubuntu server as root / sudo. It downloads the release package, extracts it, opens the panel ports, and starts the included setup/installer script if present — no manual zip steps:
 
 ```bash
-unzip AI-Xtreme-GitHub-Public-Package-v8.7.3.zip
+sudo bash -c 'apt update && apt install -y wget unzip ufw && wget -O /tmp/ai-xtreme.zip https://github.com/aliza2656-code/ai-xtreme-panel/releases/download/v8.7.3/AI-Xtreme-GitHub-Public-Package-v8.7.3.zip && rm -rf /opt/ai-xtreme-panel && mkdir -p /opt/ai-xtreme-panel && unzip -o /tmp/ai-xtreme.zip -d /opt/ai-xtreme-panel && cd /opt/ai-xtreme-panel && ufw allow 25500/tcp; ufw allow 25461/tcp; installer=$(find . -maxdepth 3 -type f \( -iname "install*.sh" -o -iname "setup*.sh" \) | head -n 1); if [ -n "$installer" ]; then chmod +x "$installer" && bash "$installer"; else echo "Package extracted to /opt/ai-xtreme-panel"; ls -la; fi'
 ```
 
-3. Follow the installation instructions / installer included inside the package on your Ubuntu server.
-4. Open the required ports in your firewall / cloud security group: **25500** and **25461**.
-5. After installation, open the panel in your browser using your server IP / domain and the panel port shown by the installer.
+After installation, open the panel in your browser:
 
-## License Activation
+```text
+http://YOUR_SERVER_IP:25500
+```
 
-For license activation, pricing, and support, contact on WhatsApp:
+## Full Ubuntu Procedure
 
-**WhatsApp: +92 319 4405519**
-
-Message with your server IP / domain after installation for activation.
+1. Prepare a fresh Ubuntu server with root / sudo access, a public IP or domain, and ports **25500** and **25461** available.
+2. Run the one-command install above.
+3. Allow **25500/tcp** and **25461/tcp** in your cloud provider security group / firewall as well as Ubuntu UFW.
+4. Open `http://YOUR_SERVER_IP:25500` and sign in with the credentials provided during setup / licensing.
+5. For support, installation issues, and licensing, contact via WhatsApp: **+92 319 4405519**
 
 ## Features
 
-- Premium IPTV panel for Ubuntu servers
-- User / line management
+- **Xtreme UI** — fully high-graphic premium theme, modern dashboard design
+- **High performance** panel experience for day-to-day streaming management
+- **All-codec support options** for flexible stream handling
 - Live streams, movies (VOD), and series management
-- Reseller / admin management
-- Panel access on ports 25500 and 25461
-- License activation and support via WhatsApp
+- User / line and reseller / admin management
+- Ubuntu server deployment with direct one-command install
+- Panel / streaming ports **25500** and **25461**
+- Professional support, installation help, and licensing via WhatsApp
 
-## Ports
+## Panel Images / Screenshots
 
-| Port | Use |
-| --- | --- |
-| 25500 | Panel / streaming |
-| 25461 | Panel / streaming |
+![Xtreme UI Login](https://img.shields.io/badge/Xtreme%20UI-Login%20Screen-blue?style=for-the-badge)
+![Premium Dashboard](https://img.shields.io/badge/Premium-Dashboard-purple?style=for-the-badge)
+![High Graphic Theme](https://img.shields.io/badge/High%20Graphic-Premium%20Theme-success?style=for-the-badge)
 
-Make sure both ports are open (TCP) on the server firewall.
+> Panel login and dashboard screenshots: the Xtreme UI login screen features a high-graphic premium background with a clean centered sign-in card. Dashboard, streams, users, and settings screenshots will be showcased in this section — upload panel images to this repository to display them here.
 
-## Support & Credit
+<!-- Add actual images here, for example: ![Login](screenshots/login.png) ![Dashboard](screenshots/dashboard.png) -->
 
-- Support / License: WhatsApp **+92 319 4405519**
-- Credit: AI Xtreme
-For support, installation issues, and licensing, contact via WhatsApp: **+92 319 4405519**
+## Download
 
-## Badges
+- Release v8.7.3: https://github.com/aliza2656-code/ai-xtreme-panel/releases/tag/v8.7.3
+- Package: `AI-Xtreme-GitHub-Public-Package-v8.7.3.zip`
+- Repository: https://github.com/aliza2656-code/ai-xtreme-panel
 
-![Panel](https://img.shields.io/badge/AI%20Xtreme-Premium%20IPTV%20Panel-blue)
-![Version](https://img.shields.io/badge/version-v8.7.3-green)
-![Ubuntu](https://img.shields.io/badge/Ubuntu-Supported-orange)
-![Ports](https://img.shields.io/badge/ports-25500%20%7C%2025461-lightgrey)
-![License](https://img.shields.io/badge/license-WhatsApp%20%2B92%20319%204405519-success)
+## Support, Installation & Licensing
 
-## Screenshots
+For support, installation issues, and licensing, contact via WhatsApp:
 
-Panel screenshots will be added here. If you are viewing this repository, check the package / release assets for included panel images.
+**WhatsApp: +92 319 4405519**
 
-<!-- Screenshot placeholder: add panel dashboard, login, streams, and users screenshots here -->
-
-## Full Ubuntu Install Procedure
-
-1. Prepare a fresh Ubuntu server with root / sudo access and a public IP or domain.
-2. Update the server: `sudo apt update && sudo apt upgrade -y`
-3. Install unzip if needed: `sudo apt install -y unzip`
-4. Download **AI-Xtreme-GitHub-Public-Package-v8.7.3.zip** from this repository / Release v8.7.3.
-5. Extract it: `unzip AI-Xtreme-GitHub-Public-Package-v8.7.3.zip`
-6. Open the extracted folder and follow the setup file / installer instructions included in the package. Run the included setup file exactly as instructed inside the package.
-7. Open ports **25500** and **25461** (TCP) in Ubuntu firewall and your cloud provider security group, for example: `sudo ufw allow 25500/tcp && sudo ufw allow 25461/tcp`
-8. After setup completes, open the panel in your browser using your server IP / domain and the port shown by the installer.
-9. For support, installation issues, and licensing, contact via WhatsApp: **+92 319 4405519**
+Credit: AI Xtreme
