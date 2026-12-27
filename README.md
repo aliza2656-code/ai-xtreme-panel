@@ -66,3 +66,14 @@ For support, installation issues, and licensing, contact via WhatsApp:
 **WhatsApp: +92 319 4405519**
 
 Credit: AI Xtreme
+
+## Original Panel Screenshots
+
+### Dashboard
+
+![AI Xtreme Dashboard](screenshots/ai-xtreme-dashboard.png)
+
+### Login
+
+![AI Xtreme Login](screenshots/ai-xtreme-login.png)
+
