@@ -77,3 +77,22 @@ Credit: AI Xtreme
 
 ![AI Xtreme Login](screenshots/ai-xtreme-login.png)
 
+
+## Latest Release v8.7.4 (English)
+
+![Version](https://img.shields.io/badge/version-v8.7.4-green)
+
+Download: https://github.com/aliza2656-code/ai-xtreme-panel/releases/tag/v8.7.4
+
+- Full Ubuntu package: `AI-Xtreme-v8.7.4-Ubuntu.zip`
+- Upgrade package: `AI-Xtreme-v8.7.4-Upgrade.zip`
+
+### Direct One-Command Install v8.7.4
+
+```bash
+sudo bash -c 'apt update && apt install -y wget unzip ufw && wget -O /tmp/ai-xtreme.zip https://github.com/aliza2656-code/ai-xtreme-panel/releases/download/v8.7.4/AI-Xtreme-v8.7.4-Ubuntu.zip && rm -rf /opt/ai-xtreme-panel && mkdir -p /opt/ai-xtreme-panel && unzip -o /tmp/ai-xtreme.zip -d /opt/ai-xtreme-panel && cd /opt/ai-xtreme-panel && ufw allow 25500/tcp; ufw allow 25461/tcp; installer=$(find . -maxdepth 3 -type f \( -iname "install*.sh" -o -iname "setup*.sh" \) | head -n 1); if [ -n "$installer" ]; then chmod +x "$installer" && bash "$installer"; else echo "Package extracted to /opt/ai-xtreme-panel"; ls -la; fi'
+```
+
+Then open http://YOUR_SERVER_IP:25500
+
+For support, installation issues, and licensing, contact via WhatsApp: +92 319 4405519
